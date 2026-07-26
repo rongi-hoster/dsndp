@@ -1,4 +1,4 @@
-import facultySciencePhoto from '../assets/ufitinema-bonaventure.jpg'
+import facultySciencePhoto from '../assets/ufitinema-bonaventure.png'
 
 export const school = {
   name: 'GSNDP Cyanika',
@@ -68,25 +68,25 @@ export const about = {
   ],
   schoolLeaders: [
     {
-      name: 'Jean Claude NSHIMIYIMANA',
+      name: 'Jean Bosco Habimana',
       role: 'Head Teacher',
       photo:
         'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'Innocent NSHIMIYIMANA',
+      name: 'Marie Claire Uwase',
       role: 'Deputy Head Teacher in charge of Studies',
       photo:
         'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'KABAYIZA Anslme',
+      name: 'Eric Niyonzima',
       role: 'Accountant',
       photo:
         'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'XXXXXX',
+      name: 'Grace Mukamana',
       role: 'Secretary',
       photo:
         'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80',
