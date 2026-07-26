@@ -1,4 +1,4 @@
-import facultySciencePhoto from '../assets/ufitinema-bonaventure.png'
+import facultySciencePhoto from '../assets/bona.jpeg'
 
 export const school = {
   name: 'GSNDP Cyanika',
