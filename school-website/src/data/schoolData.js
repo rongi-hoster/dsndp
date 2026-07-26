@@ -68,25 +68,25 @@ export const about = {
   ],
   schoolLeaders: [
     {
-      name: 'Jean Bosco Habimana',
+      name: 'Jean Claude NSHIMIYIMANA',
       role: 'Head Teacher',
       photo:
         'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'Marie Claire Uwase',
+      name: 'Innocent NSHIMIYIMANA',
       role: 'Deputy Head Teacher in charge of Studies',
       photo:
         'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'Eric Niyonzima',
+      name: 'KABAYIZA Anslme',
       role: 'Accountant',
       photo:
         'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80',
     },
     {
-      name: 'Grace Mukamana',
+      name: 'XXXXXX',
       role: 'Secretary',
       photo:
         'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80',
